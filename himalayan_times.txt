@@ -1,0 +1,56 @@
+[
+    {
+        "title": "EC intensifies code of conduct enforcement",
+        "content": "With 33 days remaining until the March 5 House of Representatives elections, the Election Commission (EC) has stepped up monitoring to ensure strict enforcement of the Election Code of Conduct, 2082.",
+        "url": "https://thehimalayantimes.com/nepal/ec-intensifies-code-of-conduct-enforcement",
+        "scraped_at": "2026-01-31T20:48:22.937715"
+    },
+    {
+        "title": "Baglung produces oranges worth around Rs 270 million",
+        "content": "Baglung district has produced oranges worth around Rs 270 million this year, marking an increase of Rs 4.4 million compared to last year.",
+        "url": "https://thehimalayantimes.com/business/baglung-produces-oranges-worth-around-rs-270-million",
+        "scraped_at": "2026-01-31T20:48:22.937885"
+    },
+    {
+        "title": "Birgunj Customs records food imports worth Rs 11.57 billion in first half of FY 2082/83",
+        "content": "The Birgunj Customs Office recorded food imports worth Rs 11.57 billion in the first half of the current fiscal year 2082/83 BS, slightly lower than the corresponding period of the previous fiscal year.",
+        "url": "https://thehimalayantimes.com/business/birgunj-customs-records-food-imports-worth-rs-1157-billion-in-first-half-of-fy-208283",
+        "scraped_at": "2026-01-31T20:48:22.938153"
+    },
+    {
+        "title": "Sample ballot papers unveiled; Kathmandu to have largest size",
+        "content": "The Election Commission (EC) on Friday unveiled sample ballot papers for all districts and electoral constituencies ahead of the March 5 House of Representatives elections, as part of its voter education initiative.",
+        "url": "https://thehimalayantimes.com/nepal/sample-ballot-papers-unveiled-kathmandu-to-have-largest-size",
+        "scraped_at": "2026-01-31T20:48:22.938936"
+    },
+    {
+        "title": "NC President Thapa calls for party unity",
+        "content": "",
+        "url": "https://thehimalayantimes.com/kathmandu/nc-president-thapa-calls-for-party-unity",
+        "scraped_at": "2026-01-31T20:48:22.945962"
+    },
+    {
+        "title": "Bangladesh's ousted leader Hasina denounces the upcoming election from her exile in India",
+        "content": "",
+        "url": "https://thehimalayantimes.com/world/bangladeshs-ousted-leader-hasina-denounces-the-upcoming-election-from-her-exile-in-india",
+        "scraped_at": "2026-01-31T20:48:22.946015"
+    },
+    {
+        "title": "History-chasing Djokovic and Alcaraz to meet in Australian Open final after epic wins",
+        "content": "",
+        "url": "https://thehimalayantimes.com/sports/history-chasing-djokovic-and-alcaraz-to-meet-in-australian-open-final-after-epic-wins",
+        "scraped_at": "2026-01-31T20:48:22.946055"
+    },
+    {
+        "title": "Islamic State claims responsibility for Niger air base attack",
+        "content": "",
+        "url": "https://thehimalayantimes.com/world/islamic-state-claims-responsibility-for-niger-air-base-attack",
+        "scraped_at": "2026-01-31T20:48:22.946102"
+    },
+    {
+        "title": "What is causing defoliation in Shorea robusta in Nepal's Dailekh district?",
+        "content": "",
+        "url": "https://thehimalayantimes.com/nepal/what-is-causing-defoliation-in-shorea-robusta-in-nepals-dailekh-district",
+        "scraped_at": "2026-01-31T20:48:22.946142"
+    }
+]
